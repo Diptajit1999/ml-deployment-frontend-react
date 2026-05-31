@@ -1,0 +1,184 @@
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.main-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* Layout */
+
+.prediction-layout {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Card */
+
+.card {
+  background: white;
+  width: 500px;
+  padding: 25px;
+  border-radius: 16px;
+
+  box-shadow:
+    0 4px 15px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  font-size: 16px;
+}
+
+button {
+  margin-top: 20px;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  background: #2563eb;
+
+  color: white;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Result */
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 15px;
+
+  margin-bottom: 12px;
+
+  border-radius: 8px;
+
+  background: #f7f9fc;
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+
+/* Large Laptop */
+
+@media (max-width: 1200px) {
+  .card {
+    width: 450px;
+  }
+}
+
+/* Tablet Landscape */
+
+@media (max-width: 992px) {
+  .prediction-layout {
+    gap: 20px;
+  }
+
+  .card {
+    width: 400px;
+  }
+}
+
+/* Tablet Portrait */
+
+@media (max-width: 768px) {
+  .prediction-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
+
+/* Large Phones */
+
+@media (max-width: 576px) {
+  .app-container {
+    padding: 20px;
+  }
+
+  .main-title {
+    font-size: 1.8rem;
+  }
+
+  .card {
+    width: 100%;
+    padding: 20px;
+  }
+}
+
+/* Small Phones */
+
+@media (max-width: 375px) {
+  .main-title {
+    font-size: 1.5rem;
+  }
+
+  input,
+  select,
+  button {
+    font-size: 14px;
+  }
+}
