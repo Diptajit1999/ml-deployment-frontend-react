@@ -3,6 +3,7 @@ import React from "react";
 function PredictionResult({ result, loading }) {
 
   return (
+    
     <div className="card">
 
       <h2>Prediction Result</h2>

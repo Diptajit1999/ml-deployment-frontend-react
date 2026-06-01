@@ -1,7 +1,9 @@
 
 
 export const predictCustomerPurchase = async (userData) => {
+
   const response = await fetch(
+    
     "https://machine-learning-model-deployment-react.onrender.com/predict",
     {
       method: "POST",

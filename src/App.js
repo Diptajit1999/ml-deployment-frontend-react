@@ -10,6 +10,7 @@ function App() {
   const [loading, setLoading] = useState(false);
 
   const handlePrediction = async (userData) => {
+
     try {
       setLoading(true);
 
@@ -22,6 +23,7 @@ function App() {
     } finally {
       setLoading(false);
     }
+    
   };
 
   return (
